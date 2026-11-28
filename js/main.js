@@ -49,7 +49,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 let isVoicelinePlaying = false;
 
@@ -67,21 +68,22 @@ const AUDIO_DETAIL = [
                 "せ、先生！？これは、その……！"
             ],
             English: [
-                "Eh, hyaaa?!",
-                "S-Sensei?! This is... I mean...!"
+                "H-Huuh?!",
+                "S-Sensei?! This is, well...!"
             ],
             Chinese: [
                 "咦！呀啊啊！？",
                 "老、老师！？这是，那个……！"
             ],
             TraditionalChinese: [
-                "咦！呀啊啊！？",
-                "老、老師！？這是，那個……！"
+                "咦，呀啊啊！？",
+                "老，老師！？這是，那個……！"
             ],
             Korean: [
-                "아뇨, 아뇨!",
-                "S-Sensei?! 이것은..."
-            ]
+                "어, 어어어?!",
+                "서, 선생님!? 이건, 그러니까……!"
+            ],
+            Thai: ["เอ๊ะ... เอ๋?!","คะ... คุณครู!? นี่มัน คือว่า...!"]
         }
     },
     {
@@ -91,21 +93,22 @@ const AUDIO_DETAIL = [
                 "サヤさんが、少し不安定になるかもと仰っていましたが……っまさか……？"
             ],
             English: [
-                "C-Come to think of it...",
-                "Saya-san did mention that things might become a bit unstable... But could it really be...?"
+                "N-N-Now that I think about it...",
+                "When Saya said it could get slightly unstable, did she mean...?"
             ],
             Chinese: [
                 "这、这么说来……。",
                 "纱绫说过药效有些不稳……难不成……？"
             ],
             TraditionalChinese: [
-                "這、這麼說來……。",
-                "紗綾說過藥效有些不穩……難不成……？"
+                "話，話說回來……",
+                "沙耶同學說過可能會變得有些不穩定……難道說……？"
             ],
             Korean: [
-                "생각해봐...",
-                "Saya-san은 상황이 좀 불안정해질 수 있다고 언급했지만..."
-            ]
+                "그, 그그그, 그러고 보니",
+                "사야 양이, 살짝 불안정해질 수도 있다고 한 게, 혹시……?"
+            ],
+            Thai: ["ระ... ระระระ... หรือว่า","ที่คุณซายะบอกว่า อาจไม่เสถียรนิดหน่อยก็ได้ หรือว่าจะเป็น...?"]
         }
     },
     {
@@ -115,21 +118,22 @@ const AUDIO_DETAIL = [
                 "わ、私はどうしたら……！"
             ],
             English: [
-                "Y-You don't need to apologize, Sensei...! I-I mean... um... err...",
-                "W-What am I supposed to do...?!"
+                "Wow...?! Why are you apologizing, Sensei?! More importantly...!",
+                "Wh-What should I do...?!"
             ],
             Chinese: [
                 "不、老师不需要道歉……！话说……那个……呃。",
                 "我、我该怎么办……！"
             ],
             TraditionalChinese: [
-                "不、老師不需要道歉……！話說……那個……呃。",
-                "我、我該怎麼辦……！"
+                "老，老師沒有必要道歉……！不，不如說……那個……這個。",
+                "我，我到底該怎麼辦……！"
             ],
             Korean: [
-                "사과할 필요 없어, 상사...",
-                "내가 뭘 해야 할까요?"
-            ]
+                "아와와……?! 왜 선생님이 사과하시는 건가요?! 그보다……!",
+                "저, 저는 어떻게 해야……!"
+            ],
+            Thai: ["อ๊ายยย...?! ทำไมคุณครู ถึงเป็นฝ่ายขอโทษล่ะคะ?! ที่สำคัญกว่านั้น...!","ฉะ... ฉันควรทำยังไงดี...!"]
         }
     },
     {
@@ -140,9 +144,9 @@ const AUDIO_DETAIL = [
                 "そこに立っていただいてもいいですか？隠れるので……。"
             ],
             English: [
-                "No! Don't look!",
-                "U-Um...!",
-                "Could you please stand right there? I need to hide behind you..."
+                "No, don't do that!",
+                "W-Well...!",
+                "Could you stay there? I'll hide..."
             ],
             Chinese: [
                 "不行！",
@@ -150,15 +154,16 @@ const AUDIO_DETAIL = [
                 "可以请您站在那里吗？我会找个地方躲起来……。"
             ],
             TraditionalChinese: [
-                "不行！",
-                "那，那個……",
-                "可以請您站在那裡嗎？我會找個地方躲起來……。"
+                "不可以！",
+                "那，那個……！",
+                "可以請您站在那裡嗎？因為我要躲起來……"
             ],
             Korean: [
-                "안 봐!",
-                "저……",
-                "저기 서 주시겠어요?"
-            ]
+                "안 돼요!",
+                "그, 그게……!",
+                "거기 계셔 주시겠어요? 숨을 테니까……"
+            ],
+            Thai: ["ไม่ได้นะคะ!","คะ... คือว่า...!","ช่วยอยู่ตรงนั้นได้มั้ยคะ? ฉันจะไปซ่อนตัวค่ะ..."]
         }
     },
     {
@@ -168,21 +173,22 @@ const AUDIO_DETAIL = [
                 "先生、でしたら……もう少しこのまま、でも……。"
             ],
             English: [
-                "I'm... fine, really.",
-                "So, Sensei... if it's okay with you... could we stay like this just a little longer...?"
+                "I'm...f-fine.",
+                "If it's you, Sensei... You can stay there a little longer..."
             ],
             Chinese: [
                 "我……没问题的。",
                 "老师……再稍等一下……。"
             ],
             TraditionalChinese: [
-                "我……沒問題的。",
-                "老師……再稍等一下……。"
+                "我……不要緊的。",
+                "如果是老師的話……再稍微維持這樣，也是……"
             ],
             Korean: [
-                "정말 괜찮아요",
-                "그래서, 상사님... 괜찮다면... 좀 더 이렇게 있을 수 있을까요?"
-            ]
+                "저는…… 괜찮, 으니까요.",
+                "선생님이라면…… 조금 더, 그대로 계셔 주셔도……"
+            ],
+            Thai: ["ฉัน... ไม่เป็นไรค่ะ","ถ้าเป็นคุณครูละก็... จะอยู่แบบนั้น ต่ออีกสักหน่อยก็ได้..."]
         }
     }
 ];
@@ -307,7 +313,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -483,6 +489,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -496,6 +512,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -505,7 +523,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
