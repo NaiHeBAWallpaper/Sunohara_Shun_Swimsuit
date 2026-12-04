@@ -1,3 +1,5 @@
+![Sunohara Shun (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Sunohara Shun (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
